@@ -28,11 +28,11 @@
   },
   "homepage": "https://github.com/ninjulia/becausejulia#readme",
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy": "^3.2.0",
     "autoprefixer": "^10.4.20",
     "bootstrap": "^5.3.3",
     "cross-env": "^7.0.3",
-    "cssnano": "^7.0.6",
+    "cssnano": "^10.2.0",
     "fast-glob": "^3.3.3",
     "markdown-it": "^14.3.3",
     "netlify-cli": "^27.20.1",
